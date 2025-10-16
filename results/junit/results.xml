@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="13" time="5.258" timestamp="2025-10-16T14:02:29.605793-04:00" hostname="Ganeshs-Mac-Studio.local"><testcase classname="tests.ai.test_ai_risk_flagging" name="test_ai_risk_flagging" time="0.001" /><testcase classname="tests.ai.test_ai_root_cause_explainer" name="test_ai_rca" time="0.000" /><testcase classname="tests.api.test_crud_operations" name="test_crud_cycle" time="0.329"><failure message="assert 404 == 200&#10; +  where 404 = &lt;Response [404]&gt;.status_code">tests/api/test_crud_operations.py:8: in test_crud_cycle
+    assert read.status_code == 200
+E   assert 404 == 200
+E    +  where 404 = &lt;Response [404]&gt;.status_code</failure></testcase><testcase classname="tests.api.test_health" name="test_health_endpoint" time="0.150" /><testcase classname="tests.api.test_negative_scenarios" name="test_invalid_resource" time="0.145" /><testcase classname="tests.data.test_data_outlier_detection" name="test_outliers" time="0.005"><failure message="assert not True&#10; +  where True = Empty DataFrame\nColumns: [id, value]\nIndex: [].empty">tests/data/test_data_outlier_detection.py:8: in test_outliers
+    assert not out.empty
+E   assert not True
+E    +  where True = Empty DataFrame\nColumns: [id, value]\nIndex: [].empty</failure></testcase><testcase classname="tests.data.test_data_quality" name="test_no_duplicates" time="0.002" /><testcase classname="tests.llm.test_llm_answer_similarity" name="test_similarity" time="0.119" /><testcase classname="tests.llm.test_llm_json_validity" name="test_json_validity" time="0.000" /><testcase classname="tests.performance.test_api_performance" name="test_api_performance_sla" time="0.129" /><testcase classname="tests.performance.test_load_parallel_requests" name="test_load_parallel_requests" time="0.342" /><testcase classname="tests.security.test_sql_injection" name="test_sql_injection_httpbin" time="0.129"><failure message="assert 503 == 200&#10; +  where 503 = &lt;Response [503]&gt;.status_code">tests/security/test_sql_injection.py:5: in test_sql_injection_httpbin
+    assert r.status_code==200
+E   assert 503 == 200
+E    +  where 503 = &lt;Response [503]&gt;.status_code</failure></testcase><testcase classname="tests.ui.test_ui_login_playwright" name="test_ui_login" time="0.702"><failure message="playwright._impl._errors.TargetClosedError: Page.title: Target page, context or browser has been closed">tests/ui/test_ui_login_playwright.py:9: in test_ui_login
+    assert page.title() is not None
+           ^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py:9813: in title
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.title()))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/playwright/_impl/_page.py:828: in title
+    return await self._main_frame.title()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/playwright/_impl/_frame.py:864: in title
+    return await self._channel.send("title", None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/playwright/_impl/_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+venv/lib/python3.14/site-packages/playwright/_impl/_connection.py:558: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TargetClosedError: Page.title: Target page, context or browser has been closed</failure></testcase></testsuite></testsuites>

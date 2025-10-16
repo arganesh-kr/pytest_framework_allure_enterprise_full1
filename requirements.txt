@@ -1,0 +1,17 @@
+pytest
+requests
+pyyaml
+allure-pytest
+sentence-transformers
+openai
+jsonschema
+scipy
+psutil
+playwright
+flask
+ghp-import
+pandas
+numpy
+matplotlib
+scikit-learn
+tqdm        

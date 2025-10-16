@@ -1,0 +1,8 @@
+project_name: demo-project
+language: python
+test_type: api
+runner_image: python:3.10
+test_command: pytest -q
+results_path: results/allure-report/
+environment:
+  TEST_ENV: staging

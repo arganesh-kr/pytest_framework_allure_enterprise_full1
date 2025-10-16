@@ -1,0 +1,6 @@
+default:
+  base_url: https://jsonplaceholder.typicode.com
+  reqres_url: https://reqres.in
+  httpbin: https://httpbin.org
+  weather_api: https://api.open-meteo.com/v1/forecast
+  coindesk: https://api.coindesk.com/v1/bpi/currentprice.json

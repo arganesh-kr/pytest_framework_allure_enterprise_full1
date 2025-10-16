@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head><title>Allure Central Dashboard</title>
+<style>
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { background: #f2f2f2; }
+</style>
+</head>
+<body>
+<h1>Allure Central Dashboard</h1>
+<table>
+  <tr><th>Project</th><th>Last Run</th><th>Total</th><th>Passed</th><th>Failed</th><th>Pass Rate</th><th>Report</th></tr>
+  {% for p in projects %}
+  <tr>
+    <td>{{ p.project }}</td>
+    <td>{{ p.last_run }}</td>
+    <td>{{ p.total }}</td>
+    <td>{{ p.passed }}</td>
+    <td>{{ p.failed }}</td>
+    <td>{{ '%.1f'|format(p.pass_rate) }}%</td>
+    <td>{% if p.report_url %}<a href="{{ p.report_url }}">Open Report</a>{% else %}N/A{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>
+</body>
+</html>
